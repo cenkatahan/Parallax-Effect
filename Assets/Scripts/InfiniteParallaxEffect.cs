@@ -28,6 +28,7 @@ public class InfiniteParallaxEffect : MonoBehaviour
 
         transform.position = new Vector3(_startPosition + distance, transform.position.y, transform.position.z);
 
+        // if bg has reached the end of its length, adjust its position for infinite scrolling.
         if (movement > _startPosition + _spriteWidth)
         {
             _startPosition += _spriteWidth;

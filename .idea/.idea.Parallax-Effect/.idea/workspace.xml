@@ -42,7 +42,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "develop",
+    "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -113,7 +113,7 @@
       <updated>1757531520522</updated>
       <workItem from="1757531522475" duration="17000" />
       <workItem from="1757617378606" duration="1301000" />
-      <workItem from="1758025059392" duration="2014000" />
+      <workItem from="1758025059392" duration="2399000" />
     </task>
     <servers />
   </component>
